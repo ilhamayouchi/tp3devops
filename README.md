@@ -1,6 +1,4 @@
-# Lab CI : GitHub Actions avec Node.js
-
-![CI Pipeline](https://github.com/ilhamayouchi/ci-lab-nodejs/actions/workflows/ci.yml/badge.svg)
+# Maîtriser l'Intégration Continue avec GitHub Actions
 
 ## Objectif
 Exécuter automatiquement les tests à chaque push et Pull Request vers `main`.
@@ -23,6 +21,3 @@ Exécuter automatiquement les tests à chaque push et Pull Request vers `main`.
 npm install
 npm test
 ```
-
-## Auteur
-Ilham Ayouchi
